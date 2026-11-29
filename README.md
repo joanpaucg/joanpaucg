@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[Black Friday and Cyber Monday 2026 Live Blog: The Best Deals on Apple Devices, TVs, Fitness Tech, and More](https://lifehacker.com/tech/black-friday-live-blog-11-26-2026?utm_medium=RSS)*  
+> *[This Vizio Soundbar Comes With Wireless Surround Speakers, and It's Nearly 50% Off for Early Cyber Monday](https://lifehacker.com/tech/vizio-soundbar-wireless-surround-speakers-early-cyber-monday-2026?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
