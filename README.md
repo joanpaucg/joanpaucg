@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[This Vizio Soundbar Comes With Wireless Surround Speakers, and It's Nearly 50% Off for Early Cyber Monday](https://lifehacker.com/tech/vizio-soundbar-wireless-surround-speakers-early-cyber-monday-2026?utm_medium=RSS)*  
+> *[Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Cyber Monday](https://lifehacker.com/health/best-smartwatch-fitness-trackers-cyber-monday-2026-sale?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
