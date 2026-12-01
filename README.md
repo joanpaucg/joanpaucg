@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Cyber Monday](https://lifehacker.com/health/best-smartwatch-fitness-trackers-cyber-monday-2026-sale?utm_medium=RSS)*  
+> *[Seven Things That Surprised Me About Apple's New Health App](https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
