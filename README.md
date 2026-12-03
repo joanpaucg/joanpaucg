@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[Seven Things That Surprised Me About Apple's New Health App](https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS)*  
+> *[My Favorite Travel Headphones Are 67% Off Right Now](https://lifehacker.com/tech/jbl-tour-one-m3-headphones-sale-december-2026?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
