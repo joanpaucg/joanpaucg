@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week](https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS)*  
+> *[I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful](https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
