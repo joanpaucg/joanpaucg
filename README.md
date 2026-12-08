@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful](https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS)*  
+> *[10 Hacks Every Sonos User Should Know](https://lifehacker.com/tech/besst-sonos-hacks?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
