@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[10 Hacks Every Sonos User Should Know](https://lifehacker.com/tech/besst-sonos-hacks?utm_medium=RSS)*  
+> *[10 Books Like ‘Yesteryear’ You Should Read Next](https://lifehacker.com/entertainment/best-books-for-fans-of-yesteryear?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
