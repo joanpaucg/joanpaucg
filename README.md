@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[10 Books Like ‘Yesteryear’ You Should Read Next](https://lifehacker.com/entertainment/best-books-for-fans-of-yesteryear?utm_medium=RSS)*  
+> *[Amazon’s Echo Show 11 Smart Display Is 38% Off Right Now](https://lifehacker.com/tech/amazons-echo-show-11-smart-display-deal-december-2026?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
