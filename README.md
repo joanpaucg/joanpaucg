@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[Amazon’s Echo Show 11 Smart Display Is 38% Off Right Now](https://lifehacker.com/tech/amazons-echo-show-11-smart-display-deal-december-2026?utm_medium=RSS)*  
+> *[10 Hacks Every Google Tasks User Should Know](https://lifehacker.com/tech/10-hacks-every-google-tasks-user-should-know?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
