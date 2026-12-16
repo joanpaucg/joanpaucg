@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[Seven Tips to Find Every Collectible in GTA 6 and 100% the Game](https://lifehacker.com/entertainment/best-tips-to-find-every-collectible-in-gta6?utm_medium=RSS)*  
+> *[These DeWalt Tools Are at Their Lowest Prices of the Year Right Now](https://lifehacker.com/home/dewalt-tools-at-their-lowest-price-of-the-year?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
