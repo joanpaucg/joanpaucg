@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[This Quick, Quiet Circuit Workout Can Give You a Break From Hectic Holiday Gatherings](https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings?utm_medium=RSS)*  
+> *[Seven Tips to Find Every Collectible in GTA 6 and 100% the Game](https://lifehacker.com/entertainment/best-tips-to-find-every-collectible-in-gta6?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
