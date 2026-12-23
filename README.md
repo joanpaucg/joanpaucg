@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[I’m a Deals Writer, and These Are My Top 10 Tech Deals This Week](https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS)*  
+> *[I Tried Strava's New Chatbot, and I’m Pleasantly Surprised](https://lifehacker.com/health/i-tried-stravas-new-chatbot?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
