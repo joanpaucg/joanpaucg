@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[I Tried Strava's New Chatbot, and I’m Pleasantly Surprised](https://lifehacker.com/health/i-tried-stravas-new-chatbot?utm_medium=RSS)*  
+> *[The Out-of-Touch Adults' Guide to Kid Culture: The Roblox Vaping Sisters](https://lifehacker.com/entertainment/the-out-of-touch-adults-guide-to-kid-culture-roblox-vaping-sisters?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
