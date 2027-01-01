@@ -63,7 +63,7 @@ const joanpau = {
 
 ## Github action for LifeHacker
 ### 📰 Latest from LifeHacker
-> *[The Out-of-Touch Adults' Guide to Kid Culture: The Top Memes of 2026](https://lifehacker.com/entertainment/top-memes-of-2026?utm_medium=RSS)*  
+> *[Where to Find How Much an Empty Gym Machine Weighs](https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs?utm_medium=RSS)*  
 🔗 [Read more](https://lifehacker.com/)
 
 ---
